@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/uuno-logo.png" alt="UUNO logo" width="145">
+  <img src="./uuno-logo.png" alt="UUNO logo" width="145">
 </p>
 
 <h1 align="center">UUNO-1B-7B</h1>
