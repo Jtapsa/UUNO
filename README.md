@@ -37,9 +37,20 @@ The UUNO checkpoints from different training stages are available on Hugging Fac
 
 > [!NOTE]
 > This repository is currently under development. Training code, configurations, data preparation and translation scripts, evaluation results, and further documentation will be added soon.
+
+## Contact
+
+For questions regarding UUNO, its training process, or further technical details, feel free to contact:
+
+**Joonas Tapaninaho** — [tapaninaho.joonas@gmail.com](mailto:tapaninaho.joonas@gmail.com)
+
 ---
 
 <p align="center">
   <b>Developed by Joonas Tapaninaho at the University of Oulu.</b><br>
   Trained on the LUMI supercomputer.
+</p>
+
+<p align="center">
+  <sub>The UUNO logo was generated using ChatGPT.</sub>
 </p>
